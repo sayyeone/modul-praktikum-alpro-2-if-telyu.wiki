@@ -2,18 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Modul 4  Prosedur <em>(Procedure)</em></h1>
 <p><strong>Algoritma dan Pemrograman 2 | Semester 2</strong></p>
-<hr>
-<h2>Daftar Isi</h2>
-<ul>
-<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#41-definisi-prosedur">4.1 Definisi Prosedur</a></li>
-<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#42-deklarasi-prosedur">4.2 Deklarasi Prosedur</a></li>
-<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#43-cara-pemanggilan-prosedur">4.3 Cara Pemanggilan Prosedur</a></li>
-<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#44-parameter">4.4 Parameter</a></li>
-<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#45-pass-by-value-vs-pass-by-reference">4.5 Pass by Value vs Pass by Reference</a></li>
-<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#46-contoh-program-lengkap">4.6 Contoh Program Lengkap</a></li>
-<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#47-latihan-soal">4.7 Latihan Soal</a></li>
-</ul>
-<hr>
+
 <h2>4.1 Definisi Prosedur</h2>
 <p><strong>Prosedur</strong> adalah potongan beberapa instruksi program yang dijadikan satu instruksi baru, dengan tujuan untuk <strong>mengurangi kerumitan</strong> kode program yang kompleks. Berbeda dengan fungsi yang mengembalikan nilai, prosedur bekerja dengan cara <strong>memberikan efek langsung</strong> pada program ketika dipanggil  misalnya mencetak output, mengubah nilai variabel, atau melakukan serangkaian aksi tertentu.</p>
 <p>Suatu subprogram disebut <strong>prosedur</strong> apabila memenuhi <strong>dua syarat berikut</strong>:</p>
@@ -42,18 +31,6 @@ Bahasa pemrograman yang digunakan: <strong>Go (Golang)</strong></p>
 </body>
 </html># Modul 4  Prosedur *(Procedure)*
 **Algoritma dan Pemrograman 2 | Semester 2**
-
----
-
-## Daftar Isi
-
-- [[4.1 Definisi Prosedur](https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#41-definisi-prosedur)](#41-definisi-prosedur)
-- [[4.2 Deklarasi Prosedur](https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#42-deklarasi-prosedur)](#42-deklarasi-prosedur)
-- [[4.3 Cara Pemanggilan Prosedur](https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#43-cara-pemanggilan-prosedur)](#43-cara-pemanggilan-prosedur)
-- [[4.4 Parameter](https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#44-parameter)](#44-parameter)
-- [[4.5 Pass by Value vs Pass by Reference](https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#45-pass-by-value-vs-pass-by-reference)](#45-pass-by-value-vs-pass-by-reference)
-- [[4.6 Contoh Program Lengkap](https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#46-contoh-program-lengkap)](#46-contoh-program-lengkap)
-- [[4.7 Latihan Soal](https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#47-latihan-soal)](#47-latihan-soal)
 
 ---
 
