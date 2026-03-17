@@ -1,37 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
-
-<h2>4.1 Definisi Prosedur</h2>
-<p><strong>Prosedur</strong> adalah potongan beberapa instruksi program yang dijadikan satu instruksi baru, dengan tujuan untuk <strong>mengurangi kerumitan</strong> kode program yang kompleks. Berbeda dengan fungsi yang mengembalikan nilai, prosedur bekerja dengan cara <strong>memberikan efek langsung</strong> pada program ketika dipanggil  misalnya mencetak output, mengubah nilai variabel, atau melakukan serangkaian aksi tertentu.</p>
-<p>Suatu subprogram disebut <strong>prosedur</strong> apabila memenuhi <strong>dua syarat berikut</strong>:</p>
-<ol>
-<li><strong>Tidak ada</strong> deklarasi tipe nilai yang dikembalikan</li>
-<li><strong>Tidak terdapat</strong> kata kunci <code>return</code> di dalam badan subprogram</li>
-</ol>
-<h3>Kedudukan Prosedur dalam Program</h3>
-<p>Prosedur kedudukannya setara dengan instruksi dasar yang sudah ada, seperti assignment (<code>=</code>) maupun instruksi dari paket seperti <code>fmt.Scan</code> dan <code>fmt.Println</code>. Artinya, prosedur <strong>berdiri sendiri</strong> sebagai sebuah statement  tidak bisa di-assign ke variabel atau dijadikan bagian dari ekspresi.</p>
-<h3>Penamaan Prosedur</h3>
-<p>Karena prosedur merepresentasikan suatu <strong>proses atau aksi</strong>, nama prosedur sebaiknya berupa <strong>kata kerja</strong> yang menggambarkan apa yang dikerjakan.</p>
-
-✅ Nama yang baik | ❌ Nama yang kurang tepat
--- | --
-cetakHasil | hasil
-hitungRerata | rerata
-tampilkanMenu | menu
-bacaInput | input
-
-
-<hr>
-<blockquote>
-<p>📂 Modul ini adalah bagian dari seri <strong>Algoritma dan Pemrograman 2</strong><br>
-Bahasa pemrograman yang digunakan: <strong>Go (Golang)</strong></p>
-</blockquote></body></html><!--EndFragment-->
-</body>
-</html># Modul 4  Prosedur *(Procedure)*
-**Algoritma dan Pemrograman 2 | Semester 2**
-
----
 
 ## 4.1 Definisi Prosedur
 
