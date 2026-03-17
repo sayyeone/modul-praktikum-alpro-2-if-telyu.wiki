@@ -1,5 +1,19 @@
 <html>
 <body>
+<!--StartFragment--><html><head></head><body><h1>Modul 4  Prosedur <em>(Procedure)</em></h1>
+<p><strong>Algoritma dan Pemrograman 2 | Semester 2</strong></p>
+<hr>
+<h2>Daftar Isi</h2>
+<ul>
+<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#41-definisi-prosedur">4.1 Definisi Prosedur</a></li>
+<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#42-deklarasi-prosedur">4.2 Deklarasi Prosedur</a></li>
+<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#43-cara-pemanggilan-prosedur">4.3 Cara Pemanggilan Prosedur</a></li>
+<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#44-parameter">4.4 Parameter</a></li>
+<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#45-pass-by-value-vs-pass-by-reference">4.5 Pass by Value vs Pass by Reference</a></li>
+<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#46-contoh-program-lengkap">4.6 Contoh Program Lengkap</a></li>
+<li><a href="https://claude.ai/chat/932ebfdc-c625-491c-a53a-e5742b3bc3d9#47-latihan-soal">4.7 Latihan Soal</a></li>
+</ul>
+<hr>
 <h2>4.1 Definisi Prosedur</h2>
 <p><strong>Prosedur</strong> adalah potongan beberapa instruksi program yang dijadikan satu instruksi baru, dengan tujuan untuk <strong>mengurangi kerumitan</strong> kode program yang kompleks. Berbeda dengan fungsi yang mengembalikan nilai, prosedur bekerja dengan cara <strong>memberikan efek langsung</strong> pada program ketika dipanggil  misalnya mencetak output, mengubah nilai variabel, atau melakukan serangkaian aksi tertentu.</p>
 <p>Suatu subprogram disebut <strong>prosedur</strong> apabila memenuhi <strong>dua syarat berikut</strong>:</p>
@@ -406,3 +420,22 @@ Kembali ke main: luas dan keliling sudah terisi, langsung dicetak.
 
 > 📌 `r` dikirim sebagai **pass by value** karena prosedur hanya membutuhkan nilainya. Sedangkan `luas` dan `keliling` dikirim sebagai **pass by reference** (`&luas`, `&keliling`) karena prosedur perlu mengisi nilainya agar bisa dipakai di `main`.
 
+## Ringkasan Materi
+
+| Konsep | Penjelasan |
+|---|---|
+| **Prosedur** | Subprogram yang **tidak** mengembalikan nilai, bekerja lewat efek langsung |
+| **Syarat prosedur** | Tidak ada tipe kembalian + tidak ada `return` |
+| **Pemanggilan** | Berdiri sendiri sebagai statement, tidak bisa di-assign ke variabel |
+| **Parameter formal** | Ditulis saat deklarasi subprogram, sebagai "slot" penerima argumen |
+| **Parameter aktual** | Nilai/variabel yang dikirim saat pemanggilan, harus sesuai tipe dan jumlahnya |
+| **Pass by value** | Nilai disalin  perubahan di subprogram tidak mempengaruhi variabel asli |
+| **Pass by reference** | Alamat memori dikirim  perubahan di subprogram langsung mempengaruhi variabel asli |
+| **`in` (pseudocode)** | Pass by value pada prosedur |
+| **`in/out` (pseudocode)** | Pass by reference pada prosedur |
+| **`*` dan `&` (Go)** | `*` di parameter formal = pointer; `&` di parameter aktual = kirim alamat |
+
+---
+
+> 📂 Modul ini adalah bagian dari seri **Algoritma dan Pemrograman 2**  
+> Bahasa pemrograman yang digunakan: **Go (Golang)**
