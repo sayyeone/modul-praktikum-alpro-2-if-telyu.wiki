@@ -1,7 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Modul 4  Prosedur <em>(Procedure)</em></h1>
-<p><strong>Algoritma dan Pemrograman 2 | Semester 2</strong></p>
+<!--StartFragment--><html><head></head><body>
 
 <h2>4.1 Definisi Prosedur</h2>
 <p><strong>Prosedur</strong> adalah potongan beberapa instruksi program yang dijadikan satu instruksi baru, dengan tujuan untuk <strong>mengurangi kerumitan</strong> kode program yang kompleks. Berbeda dengan fungsi yang mengembalikan nilai, prosedur bekerja dengan cara <strong>memberikan efek langsung</strong> pada program ketika dipanggil  misalnya mencetak output, mengubah nilai variabel, atau melakukan serangkaian aksi tertentu.</p>
@@ -412,7 +411,3 @@ Kembali ke main: luas dan keliling sudah terisi, langsung dicetak.
 | **`in/out` (pseudocode)** | Pass by reference pada prosedur |
 | **`*` dan `&` (Go)** | `*` di parameter formal = pointer; `&` di parameter aktual = kirim alamat |
 
----
-
-> 📂 Modul ini adalah bagian dari seri **Algoritma dan Pemrograman 2**  
-> Bahasa pemrograman yang digunakan: **Go (Golang)**
