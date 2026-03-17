@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Modul 4  Prosedur <em>(Procedure)</em></h1>
 <h2>4.1 Definisi Prosedur</h2>
 <p><strong>Prosedur</strong> adalah potongan beberapa instruksi program yang dijadikan satu instruksi baru, dengan tujuan untuk <strong>mengurangi kerumitan</strong> kode program yang kompleks. Berbeda dengan fungsi yang mengembalikan nilai, prosedur bekerja dengan cara <strong>memberikan efek langsung</strong> pada program ketika dipanggil  misalnya mencetak output, mengubah nilai variabel, atau melakukan serangkaian aksi tertentu.</p>
 <p>Suatu subprogram disebut <strong>prosedur</strong> apabila memenuhi <strong>dua syarat berikut</strong>:</p>
