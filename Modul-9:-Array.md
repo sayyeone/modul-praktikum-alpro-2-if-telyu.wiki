@@ -1,10 +1,3 @@
-# 📦 Modul 9 Array di Go (Golang)
-
-> Materi **Algoritma dan Pemrograman 2 | Semester 2**  
-> Bahasa: Go (Golang)
-
----
-
 ## 📋 Daftar Isi
 
 - [Apa itu Array?](#apa-itu-array)
