@@ -13,7 +13,7 @@
 
 #### TIPE DATA TERSTRUKTUR
 * [Modul 7: Struct](https://github.com/sayyeone/modul-praktikum-alpro-2-if-telyu/wiki/Modul-7:-Struct)
-* [Modul 9: Array](https://github.com/sayyeone/modul-praktikum-alpro2-if-telyu/wiki/Modul-9:-Array)
+* [Modul 9: Array](https://github.com/sayyeone/modul-praktikum-alpro-2-if-telyu/wiki/Modul-9:-Array)
 
 #### PENCARIAN DATA
 * [Modul 10: Pencarian Max/Min](https://github.com/sayyeone/modul-praktikum-alpro2-if-telyu/wiki/Modul-10:-Pencarian-Max-Min)
