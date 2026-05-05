@@ -1,8 +1,3 @@
-# Modul 10 Pencarian Nilai Maksimum dan Minimum
-**Algoritma dan Pemrograman 2 | Semester 2**
-
----
-
 ## 10.1 Ide Dasar Pencarian Nilai Ekstrim
 
 Pencarian nilai maksimum atau minimum (disebut juga **nilai ekstrim**) adalah salah satu operasi paling umum pada sekumpulan data. Contoh penggunaannya sangat beragam mencari nilai ujian tertinggi, produk termurah, pembalap tercepat, dan sebagainya.
