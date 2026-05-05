@@ -67,20 +67,34 @@ func SeqSearch_2(T arrStr, n int, X string) int {
 ### Variasi Lain
 
 ```go
-type arrStr [1234]string
+package main
 
-func SeqSearch_3(T arrStr, n int, X string) int {
-    /* mengembalikan indeks dari X apabila X ditemukan di dalam array T yang berisi n buah
-       teks, atau -1 apabila X tidak ditemukan */
-    var j int = 0
-    for j < n-1 && T[j] != X {
-        j = j + 1
-    }
-    if T[j] == X {
-        return j
-    } else {
-        return -1
-    }
+import (
+	"fmt"
+)
+
+func sequentialSearch(cari int, arr []int) int {
+	for i, val := range arr {
+		if cari == val {
+			return i
+		}
+	}
+	return -1
+}
+
+func main() {
+	barisAngka := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+	var cari int
+
+	fmt.Print("Masukkan angka yang dicari: ")
+	fmt.Scan(&cari)
+
+	resultIndex := sequentialSearch(cari, barisAngka)
+	if resultIndex == -1 {
+		fmt.Println("Angka tidak ditemukan")
+	} else {
+		fmt.Printf("Angka %d ada di index %d\n", cari, resultIndex)
+	}
 }
 ```
 
