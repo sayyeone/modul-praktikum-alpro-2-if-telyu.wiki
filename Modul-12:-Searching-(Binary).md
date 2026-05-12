@@ -1,4 +1,4 @@
-## 11.1 Apa itu Binary Search?
+## 12.1 Apa itu Binary Search?
 
 Binary Search adalah algoritma pencarian yang bekerja dengan cara **menghilangkan setengah porsi array pada setiap pengulangannya**. Binary Search langsung melompat ke **tengah** data, lalu memutuskan ke arah mana pencarian harus dilanjutkan.
 
@@ -17,7 +17,7 @@ Bayangkan mencari kata di kamus tebal. Kamu tidak akan membuka dari halaman 1 ka
 
 ---
 
-## 11.2 Cara Kerja Binary Search
+## 12.2 Cara Kerja Binary Search
 
 1. Tentukan `low` (batas kiri) dan `high` (batas kanan) dari rentang pencarian
 2. Hitung `mid` = indeks tengah dari rentang saat ini: `mid = (low + high) / 2`
@@ -29,7 +29,7 @@ Bayangkan mencari kata di kamus tebal. Kamu tidak akan membuka dari halaman 1 ka
 
 ---
 
-## 11.3 Ilustrasi Binary Search
+## 12.3 Ilustrasi Binary Search
 
 ### Kasus 1 Data Ditemukan
 
@@ -61,7 +61,7 @@ Iterasi 4: low=3 > high=2 → rentang kosong → TIDAK DITEMUKAN → return -1
 
 ---
 
-## 11.4 Notasi Algoritma
+## 12.4 Notasi Algoritma
 
 **Pseudocode (array ascending):**
 
@@ -83,7 +83,7 @@ endwhile
 
 ---
 
-## 11.5 Implementasi Binary Search di Go
+## 12.5 Implementasi Binary Search di Go
 
 ### Versi 1 Mengembalikan Indeks (Array Statis)
 
@@ -156,7 +156,7 @@ Output: low[0] mid[3] high[6]
 
 ---
 
-## 11.6 Visualisasi Binary Search
+## 12.6 Visualisasi Binary Search
 
 Kalau masih bingung cara kerjanya, coba langsung lihat visualisasinya secara interaktif di link berikut:
 
@@ -164,7 +164,7 @@ https://docs.google.com/presentation/d/1XwT9k7Ne5aacwFKmwSFa8hwrQyFziWX0_xZfkEKr
 
 ---
 
-## 11.7 Binary Search pada Array Descending
+## 12.7 Binary Search pada Array Descending
 
 Jika array terurut **menurun (descending)**, arah perbandingan dibalik:
 
@@ -192,7 +192,7 @@ func binarySearchDesc(T arrInt, n int, X int) int {
 
 ---
 
-## 11.8 Binary Search pada Array of Struct
+## 12.8 Binary Search pada Array of Struct
 
 Pencarian pada struct dilakukan berdasarkan **field tertentu**. Array harus terurut berdasarkan **field yang sama** dengan yang dicari.
 
@@ -237,7 +237,7 @@ func binarySearchNIM(T arrMhs, n int, X string) int {
 
 ---
 
-## 11.9 Contoh Soal
+## 12.9 Contoh Soal
 
 ---
 
@@ -370,7 +370,7 @@ Hanya 3 tebakan untuk rentang 1-10!
 
 ---
 
-## 11.10 Ringkasan Materi
+## 12.10 Ringkasan Materi
 
 | Konsep | Penjelasan |
 |---|---|
