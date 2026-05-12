@@ -17,7 +17,7 @@
 
 #### PENCARIAN DATA
 * [Modul 10: Pencarian Max/Min](https://github.com/sayyeone/modul-praktikum-alpro-2-if-telyu/wiki/Modul-10:-Pencarian-Max-Min)
-* [Modul 11: Searching (Sequential)](https://github.com/sayyeone/modul-praktikum-alpro-2-if-telyu/wiki/Modul-10:-Pencarian-Max-Min)
+* [Modul 11: Searching (Sequential)](https://github.com/sayyeone/modul-praktikum-alpro-2-if-telyu/wiki/Modul-11:-Searching)
 * [Modul 12: Searching](https://github.com/sayyeone/modul-praktikum-alpro2-if-telyu/wiki/Modul-12:-Searching)
 
 #### PENGURUTAN DATA
