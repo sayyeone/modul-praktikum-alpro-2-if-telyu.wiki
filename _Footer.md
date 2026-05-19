@@ -1,0 +1,1 @@
+[untuk visualisasi](https://docs.google.com/presentation/d/1YjSX3HV8Iw6pWFxuYmHG5Y06NSnolywKjWCe9qZOkuE/edit?usp=sharing)
