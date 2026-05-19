@@ -21,7 +21,7 @@
 * [Modul 12: Searching (Binary)](https://github.com/sayyeone/modul-praktikum-alpro-2-if-telyu/wiki/Modul-12:-Searching-(Binary))
 
 #### PENGURUTAN DATA
-* [Modul 14: Sorting](https://github.com/sayyeone/modul-praktikum-alpro2-if-telyu/wiki/Modul-14:-Sorting)
+* [Modul 14: Sorting](https://github.com/sayyeone/modul-praktikum-alpro-2-if-telyu/wiki/Modul-14:-Sorting)
 
 #### PENGAYAAN
 * [Modul 17: Pemrosesan Sekuensial](https://github.com/sayyeone/modul-praktikum-alpro2-if-telyu/wiki/Modul-17:-Pemrosesan-Sekuensial)
